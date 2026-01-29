@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALTRUROOTS - 採用情報</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans JP', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 50%, #99f6e4 100%); }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="font-bold text-xl text-teal-600">🌿 ALTRUROOTS</div>
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+                <a href="#mission" class="hover:text-teal-600 transition">私たちについて</a>
+                <a href="#benefits" class="hover:text-teal-600 transition">働くメリット</a>
+                <a href="#staff" class="hover:text-teal-600 transition">スタッフの声</a>
+                <a href="#faq" class="hover:text-teal-600 transition">よくある質問</a>
+                <a href="#entry" class="bg-teal-600 text-white px-5 py-2.5 rounded-full hover:bg-teal-700 transition shadow-md">エントリー</a>
+            </div>
+            <button class="md:hidden text-gray-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden hero-gradient">
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-30">
+            <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="80" fill="#14b8a6" opacity="0.1"/>
+                <circle cx="150" cy="50" r="40" fill="#14b8a6" opacity="0.1"/>
+            </svg>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <div class="inline-block bg-teal-100 text-teal-800 px-4 py-1.5 rounded-full text-sm font-bold tracking-wide">
+                    🎯 RECRUITING 2026
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-gray-900">
+                    その人らしい暮らしを、<br>
+                    <span class="text-teal-600">医療でそっと支える。</span>
+                </h1>
+                <p class="text-lg text-gray-600 leading-relaxed max-w-lg">
+                    私たちは患者さん一人ひとりの「自分の場所」で過ごしたいという思いを大切にします。
+                    地域で安心して生活できる在宅医療の基盤を一緒に作りませんか？
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#entry" class="flex items-center gap-2 bg-teal-600 text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl hover:bg-teal-700 transition transform hover:-translate-y-0.5">
+                        採用にエントリーする 
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="relative h-[350px] md:h-[450px] rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-teal-200 to-teal-400 flex items-center justify-center">
+                <div class="text-center text-white p-8">
+                    <div class="text-6xl mb-4">👩‍⚕️👨‍⚕️</div>
+                    <div class="text-xl font-semibold">チームで支える在宅医療</div>
+                    <div class="text-sm mt-2 opacity-80">患者様の「自分らしさ」を大切に</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission / Vision -->
+    <section id="mission" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+                一人ひとりの意思を尊重し、<br>
+                <span class="relative inline-block mt-2">
+                    「生きる力」を支える
+                    <span class="absolute bottom-1 left-0 w-full h-3 bg-teal-200/60 -z-10"></span>
+                </span>
+            </h2>
+            <p class="text-lg text-gray-600 leading-loose">
+                障害や病気を抱えていても、住み慣れた地域や自分の家で暮らしたい。<br>
+                そんな当たり前の願いを叶えるために、私たちは医療・介護の枠を超えてサポートします。<br>
+                スタッフ一人ひとりの「思い」や「志」も尊重し、<br>
+                やりがいを持って働ける環境づくりにも力を入れています。
+            </p>
+        </div>
+    </section>
+
+    <!-- 3 Benefits / Features -->
+    <section id="benefits" class="py-20 bg-teal-50/50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-teal-600 font-bold tracking-wider uppercase text-sm">Our Culture</span>
+                <h2 class="text-3xl font-bold mt-2 text-gray-900">ALTRUROOTSで働く3つの魅力</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-teal-200 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 text-2xl">
+                        💖
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">幅広い世代を支える</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        赤ちゃんからご高齢の方まで、幅広い世代の患者様への訪問診療を行っています。多様なケースに関わることで、医療者としての視野が広がります。
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-teal-200 transition duration-300">
+                    <div class="w-14 h-14 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center mb-6 text-2xl">
+                        ⚡
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">業務DXと効率化</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        ITツールを積極的に導入し、事務作業を効率化。「患者様と向き合う時間」を最大化するための仕組みづくりを現場から提案できます。
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg hover:border-teal-200 transition duration-300">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-xl flex items-center justify-center mb-6 text-2xl">
+                        👥
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-900">ワークライフバランス</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        残業はほぼありません。オンコール体制の整備や、チームでの情報共有により、プライベートも大切にしながら働ける環境です。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-teal-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold mb-2">15<span class="text-2xl ml-1">名</span></div>
+                    <div class="text-teal-200 text-sm">スタッフ数</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold mb-2">80<span class="text-2xl ml-1">%</span></div>
+                    <div class="text-teal-200 text-sm">子育て中のスタッフ</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold mb-2">10<span class="text-2xl ml-1">h</span></div>
+                    <div class="text-teal-200 text-sm">月平均残業時間</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-4xl md:text-5xl font-bold mb-2">100<span class="text-2xl ml-1">%</span></div>
+                    <div class="text-teal-200 text-sm">有給取得率</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Staff Interviews -->
+    <section id="staff" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <span class="text-teal-600 font-bold tracking-wider uppercase text-sm">Interviews</span>
+                    <h2 class="text-3xl font-bold mt-2 text-gray-900">スタッフの声</h2>
+                </div>
+                <a href="#" class="hidden md:flex items-center gap-1 text-teal-600 font-semibold hover:gap-2 transition-all">
+                    すべてのインタビューを見る 
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[3/4] mb-4 bg-gradient-to-br from-pink-200 to-pink-400 flex items-center justify-center">
+                        <div class="text-6xl">👩‍⚕️</div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="text-xs font-bold text-teal-600 uppercase tracking-widest">Nurse</div>
+                        <h3 class="text-lg font-bold group-hover:text-teal-600 transition">「患者様の人生そのものに寄り添う看護がしたかった」</h3>
+                        <p class="text-sm text-gray-500">2023年入社 / 看護師</p>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[3/4] mb-4 bg-gradient-to-br from-blue-200 to-blue-400 flex items-center justify-center">
+                        <div class="text-6xl">👨‍⚕️</div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="text-xs font-bold text-teal-600 uppercase tracking-widest">Driver</div>
+                        <h3 class="text-lg font-bold group-hover:text-teal-600 transition">「医療チームの一員として患者様を支えられる喜び」</h3>
+                        <p class="text-sm text-gray-500">2022年入社 / アシスタント兼ドライバー</p>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl aspect-[3/4] mb-4 bg-gradient-to-br from-green-200 to-green-400 flex items-center justify-center">
+                        <div class="text-6xl">👩‍💼</div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="text-xs font-bold text-teal-600 uppercase tracking-widest">Office</div>
+                        <h3 class="text-lg font-bold group-hover:text-teal-600 transition">「事務職でも患者様のために貢献できる実感がある」</h3>
+                        <p class="text-sm text-gray-500">2021年入社 / 医療事務</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Environment / Welfare -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1 relative rounded-3xl overflow-hidden h-[350px] shadow-lg bg-gradient-to-br from-teal-100 to-teal-300 flex items-center justify-center">
+                <div class="text-center p-8">
+                    <div class="text-6xl mb-4">🏠✨</div>
+                    <div class="text-xl font-semibold text-teal-800">働きやすい環境づくり</div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 space-y-6">
+                <h2 class="text-3xl font-bold text-gray-900">
+                    ライフステージが変わっても、<br>
+                    <span class="text-teal-600">安心して働き続けられる仕組み。</span>
+                </h2>
+                <p class="text-gray-600 leading-relaxed">
+                    子育てや介護など、ライフステージの変化に合わせて働き方を柔軟に変えられる制度を整えています。
+                    時短勤務や週休3日制の相談も可能。キャリアを諦めることなく、長く活躍できる環境です。
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="text-teal-500 mt-1">✓</span>
+                        <span class="text-gray-700">週休2日（土日祝休み）※シフトによる</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-teal-500 mt-1">✓</span>
+                        <span class="text-gray-700">時短勤務制度・産育休取得実績あり</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-teal-500 mt-1">✓</span>
+                        <span class="text-gray-700">資格取得支援制度・研修費補助</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">よくある質問</h2>
+            </div>
+            <div class="space-y-6">
+                <div class="border border-gray-200 rounded-xl p-6 hover:border-teal-300 transition bg-gray-50/50">
+                    <h3 class="font-bold text-lg mb-3 flex items-start gap-3">
+                        <span class="text-teal-500">❓</span>
+                        訪問診療の経験がなくても大丈夫ですか？
+                    </h3>
+                    <p class="text-gray-600 pl-8">はい、大丈夫です。入社後は先輩スタッフが同行し、丁寧に指導しますのでご安心ください。</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-6 hover:border-teal-300 transition bg-gray-50/50">
+                    <h3 class="font-bold text-lg mb-3 flex items-start gap-3">
+                        <span class="text-teal-500">❓</span>
+                        オンコールはどのくらいの頻度ですか？
+                    </h3>
+                    <p class="text-gray-600 pl-8">職種や雇用形態によりますが、希望を考慮して決定します。オンコールなしの働き方も可能です。</p>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-6 hover:border-teal-300 transition bg-gray-50/50">
+                    <h3 class="font-bold text-lg mb-3 flex items-start gap-3">
+                        <span class="text-teal-500">❓</span>
+                        車での移動はありますか？
+                    </h3>
+                    <p class="text-gray-600 pl-8">はい、基本的には社用車での移動となります。運転免許（AT限定可）が必須となります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Footer -->
+    <footer id="entry" class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="bg-gradient-to-r from-teal-600 to-teal-700 rounded-3xl p-12 md:p-20 text-center relative overflow-hidden mb-20">
+                <div class="relative z-10 space-y-8">
+                    <h2 class="text-3xl md:text-5xl font-bold">私たちと一緒に働きませんか？</h2>
+                    <p class="text-teal-100 text-lg max-w-2xl mx-auto">
+                        見学やカジュアル面談も随時受け付けています。<br>
+                        まずはお気軽にお問い合わせください。
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="#" class="bg-white text-teal-800 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition shadow-lg">
+                            📋 募集要項を見る
+                        </a>
+                        <a href="#" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition">
+                            ✉️ お問い合わせ・見学申込
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-12 border-t border-gray-800 pt-16">
+                <div class="col-span-1 md:col-span-2 space-y-6">
+                    <div class="font-bold text-2xl text-teal-500">🌿 ALTRUROOTS</div>
+                    <p class="text-gray-400 leading-loose">
+                        医療法人社団 ALTRUROOTS<br>
+                        〒000-0000<br>
+                        東京都XX区XX 1-2-3<br>
+                    </p>
+                    <div class="flex gap-4 text-gray-400">
+                        <span class="hover:text-white cursor-pointer text-xl">📧</span>
+                        <span class="hover:text-white cursor-pointer text-xl">📞</span>
+                        <span class="hover:text-white cursor-pointer text-xl">📍</span>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Menu</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#mission" class="hover:text-white transition">私たちについて</a></li>
+                        <li><a href="#benefits" class="hover:text-white transition">働くメリット</a></li>
+                        <li><a href="#staff" class="hover:text-white transition">スタッフの声</a></li>
+                        <li><a href="#faq" class="hover:text-white transition">よくある質問</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Legal</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">プライバシーポリシー</a></li>
+                        <li><a href="#" class="hover:text-white transition">サイトマップ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center text-gray-600 text-sm">
+                © 2026 ALTRUROOTS All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
