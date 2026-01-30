@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Heart, Users, Calendar, Activity, HelpCircle, ChevronRight, Mail, Phone, MapPin } from "lucide-react";
+import { ArrowRight, CheckCircle2, Heart, Users, Activity, HelpCircle, ChevronRight, Mail, Phone, MapPin } from "lucide-react";
 
 export default function Home() {
   return (
