@@ -22,7 +22,9 @@ import {
   Leaf,
   HandHeart,
   Menu,
-  X
+  X,
+  Briefcase,
+  Activity
 } from "lucide-react";
 
 // ============================================
@@ -181,6 +183,7 @@ export default function Home() {
 
           {/* デスクトップメニュー */}
           <div className="hidden lg:flex items-center gap-10">
+            <a href="#services" className="text-sm font-medium text-gray-600 hover:text-[#2D5A4A] transition-colors">サービス紹介</a>
             <a href="#about" className="text-sm font-medium text-gray-600 hover:text-[#2D5A4A] transition-colors">私たちについて</a>
             <a href="#benefits" className="text-sm font-medium text-gray-600 hover:text-[#2D5A4A] transition-colors">働く魅力</a>
             <a href="#data" className="text-sm font-medium text-gray-600 hover:text-[#2D5A4A] transition-colors">数字で見る</a>
@@ -210,6 +213,7 @@ export default function Home() {
           className="lg:hidden overflow-hidden bg-white border-t"
         >
           <div className="px-6 py-4 space-y-4">
+            <a href="#services" className="block py-2 text-gray-600">サービス紹介</a>
             <a href="#about" className="block py-2 text-gray-600">私たちについて</a>
             <a href="#benefits" className="block py-2 text-gray-600">働く魅力</a>
             <a href="#data" className="block py-2 text-gray-600">数字で見る</a>
@@ -377,6 +381,129 @@ export default function Home() {
             <ChevronDown className="w-5 h-5" />
           </motion.div>
         </motion.div>
+      </section>
+
+      {/* ============================================ */}
+      {/* サービス紹介セクション */}
+      {/* ============================================ */}
+      <section id="services" className="py-32 bg-gradient-to-b from-white to-[#F0F8F5] relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6">
+          <AnimatedSection className="text-center mb-20">
+            <span className="inline-block text-[#5B9A89] font-bold tracking-widest text-sm mb-4">OUR SERVICES</span>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#2D5A4A] leading-tight">
+              私たちが提供する<br />
+              <span className="text-[#5B9A89]">事業サービス</span>
+            </h2>
+            <p className="mt-6 text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+              在宅医療を軸に、企業の健康支援から個別リハビリまで、<br className="hidden md:block" />
+              幅広いニーズにお応えする専門サービスをご提供しています。
+            </p>
+          </AnimatedSection>
+
+          <div className="grid lg:grid-cols-2 gap-10">
+            {/* 産業保健コンサルティング */}
+            <AnimatedSection delay={0.1}>
+              <motion.div
+                whileHover={{ y: -8, boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.15)" }}
+                transition={{ duration: 0.3 }}
+                className="bg-white rounded-3xl overflow-hidden shadow-xl border border-gray-100 h-full flex flex-col"
+              >
+                <div className="h-2 w-full bg-gradient-to-r from-[#2D5A4A] to-[#5B9A89]" />
+                <div className="p-10 flex flex-col flex-1">
+                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#2D5A4A] to-[#5B9A89] flex items-center justify-center mb-8">
+                    <Briefcase className="w-8 h-8 text-white" />
+                  </div>
+                  <div className="mb-2">
+                    <span className="text-xs font-bold tracking-widest text-[#5B9A89]">OCCUPATIONAL HEALTH</span>
+                  </div>
+                  <h3 className="text-2xl font-bold text-[#2D5A4A] mb-4">産業保健コンサルティング</h3>
+                  <p className="text-gray-600 leading-relaxed mb-8">
+                    従業員が心身ともに健康でいきいきと働けるよう、産業医・保健師と連携した専門的なサポートをご提供します。法定ストレスチェックの実施から個別面談、職場環境の改善提案まで、貴社の産業保健活動を包括的にサポートします。
+                  </p>
+                  <div className="space-y-3 flex-1">
+                    {[
+                      "ストレスチェック実施・分析支援",
+                      "健康経営推進・計画立案",
+                      "メンタルヘルス対策・職場復帰支援",
+                      "産業医・保健師との連携サポート",
+                      "長時間労働者への面接指導",
+                    ].map((item, i) => (
+                      <div key={i} className="flex items-center gap-3">
+                        <CheckCircle2 className="w-5 h-5 text-[#5B9A89] flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">{item}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-8 pt-6 border-t border-gray-100">
+                    <a href="#entry" className="group inline-flex items-center gap-2 text-[#2D5A4A] font-bold hover:text-[#5B9A89] transition-colors">
+                      詳しく相談する
+                      <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                    </a>
+                  </div>
+                </div>
+              </motion.div>
+            </AnimatedSection>
+
+            {/* 自費リハビリ */}
+            <AnimatedSection delay={0.2}>
+              <motion.div
+                whileHover={{ y: -8, boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.15)" }}
+                transition={{ duration: 0.3 }}
+                className="bg-white rounded-3xl overflow-hidden shadow-xl border border-gray-100 h-full flex flex-col"
+              >
+                <div className="h-2 w-full bg-gradient-to-r from-[#5B9A89] to-[#7AB8A8]" />
+                <div className="p-10 flex flex-col flex-1">
+                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#5B9A89] to-[#7AB8A8] flex items-center justify-center mb-8">
+                    <Activity className="w-8 h-8 text-white" />
+                  </div>
+                  <div className="mb-2">
+                    <span className="text-xs font-bold tracking-widest text-[#5B9A89]">PRIVATE REHABILITATION</span>
+                  </div>
+                  <h3 className="text-2xl font-bold text-[#2D5A4A] mb-4">自費リハビリ</h3>
+                  <p className="text-gray-600 leading-relaxed mb-8">
+                    保険診療では時間・回数に制限のあるリハビリを、自費で受けられるサービスです。一人ひとりの目標や状態に合わせ、専門の理学療法士・作業療法士が個別にプログラムを作成。在宅でのリハビリから集中的なトレーニングまで対応しています。
+                  </p>
+                  <div className="space-y-3 flex-1">
+                    {[
+                      "個別リハビリプログラムの作成・実施",
+                      "在宅・訪問リハビリ対応",
+                      "術後・退院後の集中リハビリ",
+                      "日常生活動作（ADL）の改善支援",
+                      "目標に合わせた継続サポート",
+                    ].map((item, i) => (
+                      <div key={i} className="flex items-center gap-3">
+                        <CheckCircle2 className="w-5 h-5 text-[#5B9A89] flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">{item}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-8 pt-6 border-t border-gray-100">
+                    <a href="#entry" className="group inline-flex items-center gap-2 text-[#2D5A4A] font-bold hover:text-[#5B9A89] transition-colors">
+                      詳しく相談する
+                      <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                    </a>
+                  </div>
+                </div>
+              </motion.div>
+            </AnimatedSection>
+          </div>
+
+          {/* お問い合わせCTA */}
+          <AnimatedSection delay={0.3} className="mt-16">
+            <div className="bg-gradient-to-r from-[#E8F4F0] to-[#F0F8F5] rounded-3xl p-10 text-center">
+              <p className="text-lg text-gray-600 mb-6">
+                サービスについてのご相談・お見積りはお気軽にどうぞ
+              </p>
+              <a
+                href="#entry"
+                className="inline-flex items-center gap-3 bg-[#2D5A4A] text-white px-8 py-4 rounded-full font-bold shadow-lg hover:bg-[#1e3d32] transition-all transform hover:-translate-y-0.5"
+              >
+                <Mail className="w-5 h-5" />
+                お問い合わせはこちら
+              </a>
+            </div>
+          </AnimatedSection>
+        </div>
       </section>
 
       {/* ============================================ */}
@@ -764,6 +891,7 @@ export default function Home() {
             <div>
               <h4 className="font-bold mb-6 text-lg">Menu</h4>
               <ul className="space-y-4 text-gray-400">
+                <li><a href="#services" className="hover:text-white transition-colors">サービス紹介</a></li>
                 <li><a href="#about" className="hover:text-white transition-colors">私たちについて</a></li>
                 <li><a href="#benefits" className="hover:text-white transition-colors">働く魅力</a></li>
                 <li><a href="#data" className="hover:text-white transition-colors">数字で見る</a></li>
